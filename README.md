@@ -1,0 +1,50 @@
+# atticusmas's OP-1 Field packs
+
+Packs for [open-field](https://github.com/LaP0573/open-field), the unofficial extras for the OP-1 Field on **OS 1.7.3**. Each pack lives in its own repository, with its source, its built `.pack` file, how it was tested and how to build it. This page only points to them.
+
+Not affiliated with Teenage Engineering. The screens below are the OP-1 Field's own, from the emulator or the unit.
+
+**To install a pack:** download its `.pack` from its repository, open open-field's [install page](https://lap0573.github.io/open-field/), connect the OP-1 Field, press **+** and choose the file.
+
+## Tape
+
+### [vtape](https://github.com/atticusmas/open-field-vtape)
+More tapes in TE's own tape list. When all eight slots are used, NEW still makes a tape: up to 16 more, named with the keys.
+
+![vtape](demos/vtape.gif)
+
+### [tempo snap](https://github.com/atticusmas/open-field-temposnap)
+Sets the tape's tempo from what is recorded on it. On TE's tempo screen with the tape stopped, a click of the blue knob listens to the loop (or the take under the head) and offers its tempo.
+
+![tempo snap](demos/temposnap.gif)
+
+### [loopend](https://github.com/atticusmas/open-field-loopend)
+Shift + STOP twice: the tape head goes to the loop's end, the mirror of TE's double STOP to the loop's start.
+
+![loopend](demos/loopend.gif)
+
+## Sound
+
+### [guitar](https://github.com/atticusmas/open-field-guitar)
+An acoustic guitar engine on TE's amp engine: the line input made to sound mic'd.
+
+![guitar](demos/guitar.gif)
+
+## Tidy
+
+### [hide engines](https://github.com/atticusmas/open-field-hide-engines)
+Takes TE's engines you don't use out of the engine lists (amp kept by default; dbox on the drum side). Bring any back from the settings.
+
+![hide engines](demos/hide-engines.gif)
+
+## For developers
+
+### [watchdog](https://github.com/atticusmas/open-field-watchdog)
+For anyone chasing a freeze or crash that leaves no trace: the unit resets itself on a freeze, and the next start writes a record of where it stopped.
+
+### [op1emu](https://github.com/atticusmas/op1emu)
+An OP-1 Field emulator for testing packs on a computer. Code only: bring your own firmware and unit files.
+
+## Licence
+
+Each pack has its own licence in its repository (MIT). This page and its GIFs: MIT.
