@@ -18,6 +18,11 @@ Sets the tape's tempo from what is recorded on it. On TE's tempo screen with the
 
 ![tempo snap](demos/temposnap.gif)
 
+### [speedlock](https://github.com/atticusmas/open-field-speedlock)
+Locks in the tape's varispeed. Found a speed you like with the grey knob? speedlock rewrites every track at that speed through TE's own resampler, sets the tempo to match and puts the speed back to +0, with undo. Tracks 5-8 lock too with 8 tracks 14.
+
+![speedlock](demos/speedlock.gif)
+
 ### [loopend](https://github.com/atticusmas/open-field-loopend)
 Shift + STOP twice: the tape head goes to the loop's end, the mirror of TE's double STOP to the loop's start.
 
