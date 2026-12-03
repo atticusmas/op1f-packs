@@ -35,6 +35,11 @@ An acoustic guitar engine on TE's amp engine: the line input made to sound mic'd
 
 ![guitar](demos/guitar.gif)
 
+### [amps](https://github.com/atticusmas/open-field-amps)
+Two guitar effects in TE's effect lists: porta, a Porta 424 channel (its trim pushed into op-amp clipping, its EQ, the cassette), and amp, six amp voicings with their cabinets. Each on TE's own effect page.
+
+![amps](demos/amps.gif)
+
 ## Sequencer
 
 ### [loom](https://github.com/atticusmas/open-field-loom)
