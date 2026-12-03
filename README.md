@@ -9,7 +9,7 @@ Not affiliated with Teenage Engineering. The screens below are the OP-1 Field's 
 ## Tape
 
 ### [vtape](https://github.com/atticusmas/open-field-vtape)
-More tapes in TE's own tape list. When all eight slots are used, NEW still makes a tape: up to 16 more, named with the keys.
+24 tapes in TE's own tape list: 16 more under TE's eight, each on a fixed row. NEW, LOAD, NAME, DELETE and CLONE work on every row, CLONE past eight into the first free row, keeping the original's tempo and mixer. Names typed with the keys.
 
 ![vtape](demos/vtape.gif)
 
