@@ -35,6 +35,13 @@ An acoustic guitar engine on TE's amp engine: the line input made to sound mic'd
 
 ![guitar](demos/guitar.gif)
 
+## Sequencer
+
+### [loom](https://github.com/atticusmas/open-field-loom)
+TE's own ENDLESS sequencer with a step back and a bank: walk back through the steps with shift + ochre and play over any step, a step's velocity, a transpose on the grey knob, undo, and sixteen named slots a side on the ochre click. It also keeps the unit off TE's own ENDLESS crash.
+
+![loom](demos/loom.gif)
+
 ## Tidy
 
 ### [hide engines](https://github.com/atticusmas/open-field-hide-engines)
