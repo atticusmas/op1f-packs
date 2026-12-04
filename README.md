@@ -40,6 +40,11 @@ Two guitar effects in TE's effect lists: porta, a Porta 424 channel (its trim pu
 
 ![amps](demos/amps.gif)
 
+### [junop1](https://github.com/atticusmas/open-field-junop1)
+A Juno synth engine fitted to a Roland JU-06A, both its JUNO-106 and JUNO-60 sides: one DCO, the Juno's filter, envelope and LFO, and the JU-06A's 128 factory patches on one knob.
+
+![junop1](demos/junop1.gif)
+
 ## Sequencer
 
 ### [loom](https://github.com/atticusmas/open-field-loom)
