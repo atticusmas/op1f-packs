@@ -23,6 +23,16 @@ Locks in the tape's varispeed. Found a speed you like with the grey knob? speedl
 
 ![speedlock](demos/speedlock.gif)
 
+### [stretch](https://github.com/atticusmas/open-field-stretch)
+Changes the tape's tempo with its pitch kept, or its key with its tempo kept, and writes it into the tape: every track, the clips, the loop and the tempo, with TE's undo. Tracks 5-8 too with 8 tracks 14. It rewrites tape audio: back the tape up first.
+
+![stretch](demos/stretch.gif)
+
+### [fit](https://github.com/atticusmas/open-field-fit)
+Brings one take to the tape's tempo. Set TE's loop round a break recorded at its own tempo, click the grey knob on the tempo screen: fit hears its bars and rewrites the take onto the tape's grid, every hit kept as played (KEEP) or through TE's resampler (TAPE). It rewrites tape audio: back the tape up first.
+
+![fit](demos/fit.gif)
+
 ### [loopend](https://github.com/atticusmas/open-field-loopend)
 Shift + STOP twice: the tape head goes to the loop's end, the mirror of TE's double STOP to the loop's start.
 
@@ -44,6 +54,11 @@ Two guitar effects in TE's effect lists: porta, a Porta 424 channel (its trim pu
 A Juno synth engine fitted to a Roland JU-06A, both its JUNO-106 and JUNO-60 sides: one DCO, the Juno's filter, envelope and LFO, and the JU-06A's 128 factory patches on one knob.
 
 ![junop1](demos/junop1.gif)
+
+### [drumchop](https://github.com/atticusmas/open-field-drumchop)
+TE's drum sampler page, souped up: the same page, plus a CHOP view that cuts the kit's sample onto the 24 keys (by its hits, in equal parts, on the tape's beat or by your taps), a tape cut dropped straight in and chopped, copy and paste of a key, a key's pitch onto every key, and every key snapped to zero crossings. Install regguard with it.
+
+![drumchop](demos/drumchop.gif)
 
 ## Sequencer
 
