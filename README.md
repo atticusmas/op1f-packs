@@ -50,6 +50,11 @@ Two guitar effects in TE's effect lists: porta, a Porta 424 channel (its trim pu
 
 ![amps](demos/amps.gif)
 
+### [lathe](https://github.com/atticusmas/open-field-lathe)
+A passive program equaliser after the 1950s tube program EQs, in TE's effect lists, on the master and on fx train's wagons: low boost and atten at one frequency, a high peak with its width, a high cut. Its page is TE's own master EQ page with the response painted over it. About 1.6 MB, nearly all pre-computed filter tables: far cheaper on the CPU than working the network out live.
+
+![lathe](demos/lathe.gif)
+
 ### [junop1](https://github.com/atticusmas/open-field-junop1)
 A Juno synth engine fitted to a Roland JU-06A, both its JUNO-106 and JUNO-60 sides: one DCO, the Juno's filter, envelope and LFO, and the JU-06A's 128 factory patches on one knob.
 
@@ -73,6 +78,11 @@ TE's own ENDLESS sequencer with a step back and a bank: walk back through the st
 Takes TE's engines you don't use out of the engine lists (amp kept by default; dbox on the drum side). Bring any back from the settings.
 
 ![hide engines](demos/hide-engines.gif)
+
+## Safety
+
+### [regguard](https://github.com/atticusmas/open-field-regguard)
+Closes a window for a crash inside the OP-1 Field's own firmware: it grows the unit's list of saveable objects once at the start, so a long save cannot meet the list being moved. Install it with drumchop, and with any large set of packs.
 
 ## For developers
 
