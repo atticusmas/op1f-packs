@@ -63,7 +63,7 @@ A Juno synth engine fitted to a Roland JU-06A, both its JUNO-106 and JUNO-60 sid
 ![junop1](demos/junop1.gif)
 
 ### [drumchop](https://github.com/atticusmas/open-field-drumchop)
-TE's drum sampler page, souped up: the same page, plus a CHOP view that cuts the kit's sample onto the 24 keys (by its hits, in equal parts, on the tape's beat or by your taps), a tape cut dropped straight in and chopped, copy and paste of a key, a key's pitch onto every key, and every key snapped to zero crossings. Install regguard with it.
+TE's drum sampler page, souped up: the same page, plus a CHOP view that cuts the kit's sample onto the 24 keys (by its hits, in equal parts, on the tape's beat or by your taps), cuts you can move and a trim before chopping, a tape cut dropped straight in and chopped, copy and paste of a key, any knob held to set its value on every key, every key snapped to zero crossings, and a dark mode. Install regguard with it.
 
 ![drumchop](demos/drumchop.gif)
 
