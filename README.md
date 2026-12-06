@@ -1,5 +1,7 @@
 # atticusmas's OP-1 Field packs
 
+[![Ko-fi: tips welcome](https://img.shields.io/badge/Ko--fi-tips%20welcome-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/antinomicus)
+
 Packs for [open-field](https://github.com/LaP0573/open-field), the unofficial extras for the OP-1 Field on **OS 1.7.3**. Each pack lives in its own repository, with its source, its built `.pack` file, how it was tested and how to build it. This page only points to them.
 
 Not affiliated with Teenage Engineering. The screens below are the OP-1 Field's own, from the emulator or the unit.
