@@ -16,7 +16,7 @@ Not affiliated with Teenage Engineering. The screens below are the OP-1 Field's 
 ![vtape](demos/vtape.gif)
 
 ### [tempo snap](https://github.com/atticusmas/open-field-temposnap)
-Sets the tape's tempo from what is recorded on it. On TE's tempo screen with the tape stopped, a click of the blue knob listens to the loop (or the take under the head) and offers its tempo.
+Sets the tape's tempo from what is recorded on it. On TE's tempo screen with the tape stopped, a click of the blue knob listens to the loop (or the take under the head) and offers its tempo. Version 2: REWRITE TAPE then moves the recording by less than a bar so that bar 1 lands on TE's own grid, with TE's undo.
 
 ![tempo snap](demos/temposnap.gif)
 
