@@ -57,6 +57,11 @@ A passive program equaliser after the 1950s tube program EQs, in TE's effect lis
 
 ![lathe](demos/lathe.gif)
 
+### [meatball](https://github.com/atticusmas/open-field-meatball) (beta)
+An envelope filter modelled on the Lovetone Meatball's circuit, in TE's effect lists: LP, BP and HP, four ranges, a sweep that opens or closes with each note, BLEND, on a pedal-panel page. A beta: tested in the emulator; one tester reports it works well on their unit.
+
+![meatball](demos/meatball.gif)
+
 ### [junop1](https://github.com/atticusmas/open-field-junop1)
 A Juno synth engine fitted to a Roland JU-06A, both its JUNO-106 and JUNO-60 sides: one DCO, the Juno's filter, envelope and LFO, and the JU-06A's 128 factory patches on one knob.
 
